@@ -3,7 +3,7 @@
 Basilisk is split into three repositories with one-way dependencies:
 
 ```
-basilisk-core  (Python library)          public   — github.com/GloosaRag/basilisk-core
+basilisk-core  (Python library)          public   — github.com/litworks/basilisk-core
       │  semver tag, pip "git+https://…@vX.Y.Z"
       ▼
 basilisk-server (FastAPI HTTP boundary)  private
