@@ -5,7 +5,7 @@ plain language — in Ukrainian, Russian or English — and get an answer whose
 citations open the exact page and passage of the source book.
 
 This repository is the public overview of the Basilisk platform. The RAG core
-is public at **[GloosaRag/basilisk-core](https://github.com/GloosaRag/basilisk-core)**;
+is public at **[litworks/basilisk-core](https://github.com/litworks/basilisk-core)**;
 the web platform (`basilisk-server`, `basilisk-client`) is private while the
 product is in development — this page documents how it is built and what it
 does.
@@ -16,7 +16,7 @@ does.
 
 | Repo | Role | Visibility |
 |---|---|---|
-| [`basilisk-core`](https://github.com/GloosaRag/basilisk-core) | Python RAG engine: ingest → index → hybrid retrieval → cross-language fan-out → passage gate → grounded answers | **public** |
+| [`basilisk-core`](https://github.com/litworks/basilisk-core) | Python RAG engine: ingest → index → hybrid retrieval → cross-language fan-out → passage gate → grounded answers | **public** |
 | `basilisk-server` | FastAPI HTTP boundary: OpenAPI contract, SSE streaming, accounts, tenancy + RLS, jobs, metering | private |
 | `basilisk-client` | React 19 web app: chat, notebooks, source viewer, settings, i18n (uk/en/ru) | private |
 
