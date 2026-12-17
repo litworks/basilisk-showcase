@@ -61,7 +61,7 @@ and UI work when the real core is absent.
   content through any notebook route.
 - **Campaigns** — campaigns, invites (one-address, expiry, revoke), sessions
   with a planned → active → ended → archived lifecycle and one-active-session
-  guarantee, events and notes (ACL), campaign notebook links.
+  guarantee, and campaign↔notebook links.
 - **Billing** — plans, an AI-credit ledger, reservations with TTL, idempotent
   charges (one idempotency key + payload hash), usage events.
 - **Uploads and safety** — format by content, malware-scan hook, sandboxed
@@ -118,7 +118,7 @@ the respective repo): commit, commands, results, negative cases, limits.
 
 P00–P04 gates are closed and published on `development` (core
 `v0.8.0-rc.6`, server/client `v0.1.0-rc.1`). P05 (campaigns, sessions,
-notebook links, events, notes) is in progress. Planned: Rules QA / Rules
+notebook links; events and notes are next) is in progress. Planned: Rules QA / Rules
 Engine (P06), Co-DM memory (P07), audio library (P09), full billing (P10),
 hardening and release (P11–P12).
 
